@@ -1,0 +1,92 @@
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TIC TAC TOE</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-grid"></div>
+
+<div class="wrap">
+  <h1>TIC TAC TOE</h1>
+
+  <span class="section-label">Game Mode</span>
+  <div class="mode-row">
+    <button class="mode-btn active" id="btn-multi">👥 2 Players</button>
+    <button class="mode-btn" id="btn-cpu">🤖 vs Computer</button>
+  </div>
+
+  <div class="diff-row hidden" id="diff-row">
+    <button class="diff-btn active" data-d="easy">Easy</button>
+    <button class="diff-btn" data-d="medium">Medium</button>
+    <button class="diff-btn" data-d="hard">Hard</button>
+    <button class="diff-btn" data-d="impossible">💀 Unbeatable</button>
+  </div>
+
+  <div class="scoreboard">
+    <div class="score-box glow-x" id="sbox-x">
+      <span class="score-name" id="name-x">Player X</span>
+      <span class="score-mark x">X</span>
+      <span class="score-num" id="score-x">0</span>
+    </div>
+    <div class="score-mid">
+      <span>VS</span>
+      <span class="draws-lbl">Draws</span>
+      <span id="draws">0</span>
+    </div>
+    <div class="score-box" id="sbox-o">
+      <span class="score-name" id="name-o">Player O</span>
+      <span class="score-mark o">O</span>
+      <span class="score-num" id="score-o">0</span>
+    </div>
+  </div>
+
+  <div class="status" id="status">Player X's turn</div>
+
+  <div class="board" id="board">
+    <div class="cell" data-i="0"></div>
+    <div class="cell" data-i="1"></div>
+    <div class="cell" data-i="2"></div>
+    <div class="cell" data-i="3"></div>
+    <div class="cell" data-i="4"></div>
+    <div class="cell" data-i="5"></div>
+    <div class="cell" data-i="6"></div>
+    <div class="cell" data-i="7"></div>
+    <div class="cell" data-i="8"></div>
+  </div>
+
+  <div class="music-bar">
+    <button class="music-btn" id="music-btn">
+      <div class="bars">
+        <div class="bar"></div><div class="bar"></div>
+        <div class="bar"></div><div class="bar"></div>
+      </div>
+      <span id="music-label">Music Off</span>
+    </button>
+    <input class="vol-slider" id="vol-slider" type="range" min="0" max="100" value="40" title="Volume">
+  </div>
+
+  <div class="controls">
+    <button class="btn primary" id="btn-restart">↺ New Game</button>
+    <button class="btn" id="btn-reset">Reset Score</button>
+  </div>
+</div>
+
+<div id="overlay" class="hidden">
+  <div class="ov-box">
+    <div class="ov-emoji" id="ov-emoji">🏆</div>
+    <div class="ov-title" id="ov-title">Player X Wins!</div>
+    <div class="ov-sub" id="ov-sub">Spectacular move</div>
+    <div class="ov-btns">
+      <button class="btn primary" id="ov-again">Play Again</button>
+      <button class="btn" id="ov-menu">Main Menu</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
